@@ -1,4 +1,68 @@
-export const portfolioData = {
+export interface AboutData {
+	name: string
+	title: string
+	email: string
+	phone: string
+	location: string
+	interests: string
+}
+
+export interface SkillsData {
+	languages: string[]
+	ml_ai: string[]
+	systems_infra: string[]
+}
+
+export interface ExperienceItem {
+	id: string
+	role: string
+	company: string
+	date: string
+	points: string[]
+}
+
+export interface ProjectItem {
+	id: string
+	name: string
+	stack: string[]
+	date: string
+	url: string
+	description: string
+	points: string[]
+}
+
+export interface PublicationItem {
+	id: string
+	title: string
+	venue: string
+	year: string
+	authors: string
+	type: string
+	url?: string
+	description: string
+}
+
+export interface HonorItem {
+	id: string
+	title: string
+	issuer: string
+	year: string
+	description: string
+}
+
+export interface PortfolioData {
+	about: AboutData
+	skills: SkillsData
+	experience: ExperienceItem[]
+	openSource: ProjectItem[]
+	projects: ProjectItem[]
+	honorsAndPublications: {
+		publications: PublicationItem[]
+		honors: HonorItem[]
+	}
+}
+
+export const portfolioData: PortfolioData = {
 	about: {
 		name: "AniruddhRaam Srinivasan",
 		title: "Software Engineer | Systems, Backend & AI",
@@ -97,7 +161,7 @@ export const portfolioData = {
 				"systemd",
 			],
 			date: "Aug 2025 - Present",
-			url: "", // Private repository
+			url: "",
 			description:
 				"Production full-stack university project portal deployed on-premise, serving 2,000+ students and 200+ faculty members daily.",
 			points: [
