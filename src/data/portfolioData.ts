@@ -86,12 +86,9 @@ export const portfolioData: PortfolioData = {
 		ml_ai: [
 			"PyTorch",
 			"RT-DETR (Transformer)",
-			"YOLOv11 / YOLOv8",
 			"ONNX",
 			"Scikit-learn",
-			"OpenAI Whisper",
 			"Pandas & NumPy",
-			"LLMs (Gemini, Ollama)",
 		],
 		systems_infra: [
 			"Linux / POSIX",
